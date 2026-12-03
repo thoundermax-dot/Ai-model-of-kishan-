@@ -1,0 +1,8 @@
+{
+  "name": "StrataDeploy — Cloud-Native AI & HPC Deployment Platform",
+  "description": "Cohesive cloud-native deployment platform remixing JARVICE XE Helm/Terraform Kubernetes orchestration with AI Deposit's observable semantic pipeline, blueprint retrieval, and deployment readiness triage.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
